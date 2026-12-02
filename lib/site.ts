@@ -4,7 +4,7 @@ export const site = {
   owner: 'Luke',
   base: 'Wimborne',
   // Fill these in before launch; UI hides anything left null.
-  phone: null as string | null,
+  phone: '07778 664317' as string | null,
   email: 'site.office@bournecarpentry.co.uk' as string | null,
   registeredName: null as string | null,
   companyNumber: null as string | null,
