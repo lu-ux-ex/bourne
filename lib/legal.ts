@@ -21,7 +21,7 @@ export const legalPages: LegalPage[] = [
       {
         heading: 'Marketing',
         body: [
-          'I will only send you marketing if you tick the separate, unticked marketing box. You can withdraw that at any time.',
+          'I\'ll only send you marketing if you tick the separate, unticked marketing box. You can withdraw that at any time.',
         ],
       },
       {

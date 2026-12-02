@@ -8,7 +8,7 @@ import { deliverEnquiry, type Enquiry } from '@/lib/deliver-enquiry'
 export type QuoteState = {
   status: 'idle' | 'success' | 'error'
   message?: string
-  fieldErrors?: Partial<Record<'name' | 'email' | 'phone' | 'area' | 'job' | 'message' | 'privacy', string>>
+  fieldErrors?: Partial<Record<'name' | 'email' | 'phone' | 'area' | 'job' | 'message', string>>
   values?: Record<'name' | 'email' | 'phone' | 'area' | 'job' | 'message', string>
 }
 
@@ -53,7 +53,6 @@ export async function submitQuote(_prev: QuoteState, formData: FormData): Promis
     message: clean(formData.get('message'), 2000),
     marketingOptIn: formData.get('marketing') === 'on',
   }
-  const privacyOk = formData.get('privacy') === 'on'
 
   const values = {
     name: enquiry.name,
@@ -72,7 +71,6 @@ export async function submitQuote(_prev: QuoteState, formData: FormData): Promis
   const jobNames = [...services.map((s) => s.name), 'Something else']
   if (!jobNames.includes(enquiry.job)) fieldErrors.job = 'Please choose the type of job.'
   if (enquiry.message.length < 10) fieldErrors.message = 'Please tell me a little about the job (at least 10 characters).'
-  if (!privacyOk) fieldErrors.privacy = 'Please confirm you are happy for me to use your details to reply.'
 
   if (Object.keys(fieldErrors).length > 0) {
     return { status: 'error', message: 'Please check the highlighted fields.', fieldErrors, values }

@@ -14,7 +14,7 @@ export const areas: Area[] = [
     name: 'Wimborne',
     blurb: 'My home base: period town houses, cottages and newer estates around the Minster.',
     paragraphs: [
-      'Wimborne is where I am based, so it is the quickest place for a visit, a survey or a return call. The town mixes older houses and cottages with newer estates, and that mix shapes the work.',
+      'Wimborne is where I\'m based, so it is the quickest place for a visit, a survey or a return call. The town mixes older houses and cottages with newer estates, and that mix shapes the work.',
       'Older properties often have timber windows and doors that were made to last and can usually be repaired rather than replaced. Newer homes tend to need storage, media walls and flooring.',
     ],
     typicalJobs: ['Sash and casement window repairs', 'Door hanging and fire doors', 'Alcove units and storage', 'Flooring'],

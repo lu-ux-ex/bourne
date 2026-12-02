@@ -18,7 +18,7 @@ export default function QuotePage() {
       <PageHero
         crumbs={[{ label: 'Get a quote' }]}
         title="Get a free quote"
-        lead="Tell me about the job. I will send a short self-survey link by reply, then a free written quote."
+        lead="Tell me about the job. I&apos;ll send a short self-survey link by reply, then a free written quote."
       />
       <Container className="grid gap-10 py-12 lg:grid-cols-[1fr_1.1fr]">
         <div>

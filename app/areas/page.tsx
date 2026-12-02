@@ -42,7 +42,7 @@ export default function AreasPage() {
           <h2 className="text-xl">Also covering</h2>
           <p className="mt-2 leading-relaxed">
             {otherAreas.join(', ')}. These get their own pages as real jobs come in. In the meantime, send a quote
-            request and I will tell you if I can get to you.
+            request and I&apos;ll tell you if I can get to you.
           </p>
         </section>
       </Container>

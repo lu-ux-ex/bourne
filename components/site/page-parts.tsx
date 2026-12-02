@@ -79,7 +79,7 @@ export function SectionHeading({
 
 export function CtaBand({
   title = 'Ready for a free quote?',
-  body = 'Tell me about the job. I will send a short self-survey link by reply, then a free written quote.',
+  body = 'Tell me about the job. I&apos;ll send a short self-survey link by reply, then a free written quote.',
 }: {
   title?: string
   body?: string

@@ -8,8 +8,14 @@ export function ScrapbookSpread({ compact = false }: { compact?: boolean }) {
     <div className="relative mx-auto grid max-w-3xl gap-8 sm:grid-cols-2 sm:gap-6">
       <figure className="relative -rotate-2 bg-white p-3 pb-10 shadow-[0_3px_0_rgb(58_42_31/0.25),0_8px_16px_rgb(58_42_31/0.15)]">
         <span aria-hidden="true" className="tape absolute -top-3 left-1/2 h-6 w-20 -translate-x-1/2 rotate-2" />
-        <div className="hatch flex aspect-[4/3] items-center justify-center border border-chocolate/60 bg-paper-deep p-4 text-center">
-          <span className="text-sm font-semibold">Job photo goes here once the first guide is published</span>
+        <div className="relative aspect-[4/3] overflow-hidden border border-chocolate/60 bg-paper-deep">
+          <Image
+            src="/art/emblem-repairs.png"
+            alt="Flash-style illustration of a toolbox with a hammer and saw"
+            fill
+            sizes="(min-width: 640px) 320px, 90vw"
+            className="ink-img scale-125 object-cover"
+          />
         </div>
         <figcaption className="absolute inset-x-0 bottom-2 text-center font-hand text-2xl">Step 1: measure twice</figcaption>
       </figure>

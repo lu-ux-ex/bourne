@@ -7,7 +7,7 @@ export function EmblemCard({ service }: { service: Service }) {
   return (
     <Link
       href={`/services/${service.slug}`}
-      className="lift group flex h-full flex-col border-2 border-chocolate bg-paper"
+      className="lift group flex w-full flex-col border-2 border-chocolate bg-paper"
     >
       <div className="relative aspect-square overflow-hidden border-b-2 border-chocolate">
         <Image
@@ -47,12 +47,12 @@ export function FlashSheet() {
         </div>
         <ul className="mt-8 grid grid-cols-2 gap-4 border-2 border-chocolate bg-camel/50 p-3 sm:p-5 md:grid-cols-3 md:gap-5">
           {services.map((s) => (
-            <li key={s.slug}>
+            <li key={s.slug} className="flex">
               <EmblemCard service={s} />
             </li>
           ))}
         </ul>
-        <p className="mt-4 text-sm">Timber only. I do not do uPVC work.</p>
+        <p className="mt-4 text-sm">Timber only. I don&apos;t do uPVC work.</p>
       </Container>
     </section>
   )

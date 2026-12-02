@@ -294,7 +294,7 @@ export const services: Service[] = [
     faqs: [
       {
         q: 'Are you certified?',
-        a: 'I hold a FireQual certificate in fire door installation and I am an FPA member.',
+        a: 'I hold a FireQual certificate in fire door installation and I\'m an FPA member.',
       },
       {
         q: 'Can I just add a seal to my old door?',
@@ -310,7 +310,7 @@ export const services: Service[] = [
     seoTitle: 'Timber windows in Wimborne, Poole & Bournemouth',
     seoDescription:
       'Timber sash and casement window repair and fitting. No uPVC. A local carpenter with over 20 years’ experience. Free quotes.',
-    what: 'Window work covers timber sash and casement windows: repairing rot, freeing painted-shut sashes, replacing cords and weights, refitting casements and making new windows to match. I do not work with uPVC.',
+    what: 'Window work covers timber sash and casement windows: repairing rot, freeing painted-shut sashes, replacing cords and weights, refitting casements and making new windows to match. I don\'t work with uPVC.',
     how: [
       'We inspect the windows, frames and sills to see what is sound and what is not.',
       'Rotten timber is cut out and repaired or replaced like for like.',
@@ -528,7 +528,7 @@ export const services: Service[] = [
     faqs: [
       {
         q: 'Is there a minimum job?',
-        a: 'Send the details and I will tell you. Quotes are free.',
+        a: 'Send the details and I\'ll tell you. Quotes are free.',
       },
     ],
   },

@@ -21,19 +21,19 @@ export default function AboutPage() {
       <Container className="grid gap-10 py-12 lg:grid-cols-[1.3fr_1fr]">
         <div className="max-w-2xl space-y-5 text-lg leading-relaxed">
           <p>
-            I am Luke. I grew up in Bournemouth and I am based in Wimborne. I have been a carpenter for over 20 years.
+            I&apos;m Luke. I grew up in Bournemouth and I&apos;m based in Wimborne. I&apos;ve been a carpenter for over 20 years.
           </p>
           <p>
             I started this site because most people do not know what a carpentry job actually involves, or whether they
-            need it at all. So the guides are free, the quotes are free, and I will say so if a job is not worth doing.
+            need it at all. So the guides are free, the quotes are free, and I&apos;ll say so if a job is not worth doing.
           </p>
           <h2 className="pt-4 text-2xl">How I charge</h2>
           <p>
             Quotes are free. Measuring up for materials is at my cost. Surveys, investigation and design work are
             charged, and I show the fee upfront before you commit.
           </p>
-          <h2 className="pt-4 text-2xl">What I do not do</h2>
-          <p>I do not do uPVC work. Timber only.</p>
+          <h2 className="pt-4 text-2xl">What I don&apos;t do</h2>
+          <p>I don&apos;t do uPVC work. Timber only.</p>
           <p className="text-base">
             Bourne Carpentry is part of the {site.group} group.
           </p>

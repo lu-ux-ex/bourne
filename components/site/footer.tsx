@@ -6,12 +6,10 @@ import { MothMark } from './logo'
 
 export function Footer() {
   return (
-    <footer className="on-dark mt-20 bg-chocolate text-paper">
+    <footer className="on-dark bg-chocolate text-paper">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 md:grid-cols-4">
         <div className="md:col-span-1">
-          <div className="inline-block bg-paper p-2">
-            <MothMark className="w-28" />
-          </div>
+          <MothMark onDark className="w-32" />
           <p className="mt-4 font-display text-xl uppercase">Bourne Carpentry</p>
           <p className="mt-2 text-sm leading-relaxed text-paper/85">
             Carpentry from {site.base}, for homes across Wimborne, Poole, Bournemouth, Ringwood and nearby.

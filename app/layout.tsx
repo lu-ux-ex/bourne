@@ -1,17 +1,18 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { Alfa_Slab_One, Work_Sans, Caveat } from 'next/font/google'
-import { site } from '@/lib/site'
-import { areas, otherAreas } from '@/lib/areas'
+import { site, siteDescription } from '@/lib/site'
 import { Header } from '@/components/site/header'
 import { Footer } from '@/components/site/footer'
 import { CookieBanner } from '@/components/site/cookie-banner'
-import { JsonLd } from '@/components/site/page-parts'
+import { LocalBusinessSchema } from '@/components/local-business-schema'
 import './globals.css'
 
 const alfa = Alfa_Slab_One({ subsets: ['latin'], weight: '400', variable: '--font-alfa', display: 'swap' })
 const work = Work_Sans({ subsets: ['latin'], variable: '--font-work', display: 'swap' })
 const caveat = Caveat({ subsets: ['latin'], variable: '--font-caveat', display: 'swap' })
+
+const allowIndexing = process.env.NEXT_PUBLIC_ALLOW_INDEXING === 'true'
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -19,8 +20,8 @@ export const metadata: Metadata = {
     default: 'Bourne Carpentry | Carpenter in Wimborne, Poole & Bournemouth',
     template: '%s | Bourne Carpentry',
   },
-  description:
-    'Carpenter based in Wimborne with over 20 years’ experience. Joinery, doors, fire doors, timber windows, flooring and more across Wimborne, Poole, Bournemouth and Ringwood. Free quotes.',
+  description: siteDescription,
+  robots: allowIndexing ? { index: true, follow: true } : { index: false, follow: false },
   applicationName: 'Bourne Carpentry',
   openGraph: {
     type: 'website',
@@ -38,19 +39,6 @@ export const viewport: Viewport = {
   themeColor: '#F3ECDF',
 }
 
-const localBusiness = {
-  '@context': 'https://schema.org',
-  '@type': 'HomeAndConstructionBusiness',
-  name: 'Bourne Carpentry',
-  url: site.url,
-  image: `${site.url}/art/logo-moth.png`,
-  description: 'Carpenter based in Wimborne, Dorset, serving Wimborne, Poole, Bournemouth, Ringwood and nearby.',
-  address: { '@type': 'PostalAddress', addressLocality: 'Wimborne', addressCountry: 'GB' },
-  areaServed: [...areas.map((a) => a.name), ...otherAreas].map((name) => ({ '@type': 'City', name })),
-  knowsAbout: ['Carpentry', 'Joinery', 'Fire door installation', 'Timber windows', 'Flooring'],
-  ...(site.phone ? { telephone: site.phone } : {}),
-}
-
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en-GB" className={`${alfa.variable} ${work.variable} ${caveat.variable}`}>
@@ -59,7 +47,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <main id="main">{children}</main>
         <Footer />
         <CookieBanner />
-        <JsonLd data={localBusiness} />
+        <LocalBusinessSchema />
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>

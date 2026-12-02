@@ -1,7 +1,7 @@
 import Image from 'next/image'
 import { cn } from '@/lib/utils'
 
-export function MothMark({ className }: { className?: string }) {
+export function MothMark({ className, onDark = false }: { className?: string; onDark?: boolean }) {
   return (
     <span className={cn('relative block aspect-[2.7/1] overflow-hidden', className)}>
       <Image
@@ -9,7 +9,10 @@ export function MothMark({ className }: { className?: string }) {
         alt=""
         fill
         sizes="120px"
-        className="ink-img object-cover object-top"
+        className={cn(
+          'object-cover object-top',
+          onDark ? 'mix-blend-screen [filter:grayscale(1)_invert(1)]' : 'ink-img',
+        )}
       />
     </span>
   )

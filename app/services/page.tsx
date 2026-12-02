@@ -21,7 +21,7 @@ export default function ServicesPage() {
       <Container className="py-12">
         <ul className="grid grid-cols-2 gap-4 border-2 border-chocolate bg-camel/50 p-3 sm:p-5 md:grid-cols-3 md:gap-5">
           {services.map((s) => (
-            <li key={s.slug}>
+            <li key={s.slug} className="flex">
               <EmblemCard service={s} />
             </li>
           ))}

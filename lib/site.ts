@@ -19,6 +19,9 @@ export const site = {
       : 'http://localhost:3000'),
 }
 
+export const siteDescription =
+  'Carpenter based in Wimborne with over 20 years’ experience. Joinery, doors, fire doors, timber windows, flooring and more across Wimborne, Poole, Bournemouth and Ringwood. Free quotes.'
+
 export const mainNav = [
   { label: 'Services', href: '/services' },
   { label: 'Bench Ledger', href: '/bench-ledger' },

@@ -2,7 +2,7 @@ import Link from 'next/link'
 import { MapPin } from 'lucide-react'
 import { Container } from '@/components/site/page-parts'
 import { GhostButton } from '@/components/site/cta-links'
-import { areas, otherAreas } from '@/lib/areas'
+import { areas } from '@/lib/areas'
 
 export function FromTheBench() {
   return (
@@ -16,12 +16,12 @@ export function FromTheBench() {
         </div>
         <div className="space-y-4 text-lg leading-relaxed">
           <p>
-            I am Luke. I grew up in Bournemouth, I am based in Wimborne, and I have been a carpenter for over 20
+            I&apos;m Luke. I grew up in Bournemouth, I&apos;m based in Wimborne, and I&apos;ve been a carpenter for over 20
             years. You deal with me from the first message to the last screw.
           </p>
           <p>
-            I hold an SMSTS certificate, I am an FPA member, and I hold a FireQual certificate in fire door
-            installation. I will tell you straight if a job is not worth doing.
+            I hold an SMSTS certificate, I&apos;m an FPA member, and I hold a FireQual certificate in fire door
+            installation. I&apos;ll tell you straight if a job is not worth doing.
           </p>
           <GhostButton href="/about">More about me</GhostButton>
         </div>
@@ -51,9 +51,7 @@ export function WhereIWork() {
             </li>
           ))}
         </ul>
-        <p className="mt-6 text-sm">
-          Also covering {otherAreas.join(', ')}. Pages for these are added as real jobs come in.
-        </p>
+        <p className="mt-6 text-sm">Also covering Verwood, Broadstone, Corfe Mullen and West Moors.</p>
       </Container>
     </section>
   )

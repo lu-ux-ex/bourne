@@ -91,20 +91,12 @@ export function QuoteForm({
       </div>
 
       <p id={id('purpose')} className="text-sm leading-relaxed">
-        I will use your details only to reply about this job and prepare your free quote. See the{' '}
+        I&apos;ll use your details only to reply about this job and prepare your free quote. See the{' '}
         <Link href="/legal/privacy" className="font-semibold underline underline-offset-4">
           privacy notice
         </Link>
         .
       </p>
-
-      <div>
-        <label className="flex items-start gap-3 text-sm">
-          <input type="checkbox" name="privacy" className="mt-1 size-5 accent-[#3a2a1f]" aria-invalid={!!err.privacy} />
-          <span>I am happy for you to use my details to reply to this enquiry.</span>
-        </label>
-        {err.privacy && <p className="mt-1 text-sm font-semibold text-morello">{err.privacy}</p>}
-      </div>
 
       <label className="flex items-start gap-3 text-sm">
         <input type="checkbox" name="marketing" className="mt-1 size-5 accent-[#3a2a1f]" />
