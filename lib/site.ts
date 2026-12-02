@@ -5,13 +5,15 @@ export const site = {
   base: 'Wimborne',
   // Fill these in before launch; UI hides anything left null.
   phone: null as string | null,
-  email: null as string | null,
+  email: 'site.office@bournecarpentry.co.uk' as string | null,
   registeredName: null as string | null,
   companyNumber: null as string | null,
   registeredOffice: null as string | null,
   fpaNumber: null as string | null,
   fireQualNumber: null as string | null,
   publicLiability: false,
+  // Phase 2: switch on when Blood, Sweat & Sawdust and Amazon Associates go live.
+  showToolReviews: false,
   url:
     process.env.NEXT_PUBLIC_SITE_URL ??
     (process.env.VERCEL_PROJECT_PRODUCTION_URL
@@ -22,13 +24,15 @@ export const site = {
 export const siteDescription =
   'Carpenter based in Wimborne with over 20 years’ experience. Joinery, doors, fire doors, timber windows, flooring and more across Wimborne, Poole, Bournemouth and Ringwood. Free quotes.'
 
-export const mainNav = [
+const allNav = [
   { label: 'Services', href: '/services' },
   { label: 'Bench Ledger', href: '/bench-ledger' },
   { label: 'Blood, Sweat & Sawdust', href: '/blood-sweat-sawdust' },
   { label: 'Areas', href: '/areas' },
   { label: 'About', href: '/about' },
 ] as const
+
+export const mainNav = allNav.filter((n) => site.showToolReviews || n.href !== '/blood-sweat-sawdust')
 
 export const credentials = [
   'Over 20 years at the bench',

@@ -41,7 +41,7 @@ export function Footer() {
       </div>
       <div className="border-t border-paper/30">
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-6 text-sm text-paper/90">
-          <p>As an Amazon Associate I earn from qualifying purchases.</p>
+          {site.showToolReviews ? <p>As an Amazon Associate I earn from qualifying purchases.</p> : null}
           <ul className="flex flex-wrap gap-x-5 gap-y-1">
             {legalLinks.map((l) => (
               <li key={l.href}>

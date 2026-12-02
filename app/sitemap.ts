@@ -10,7 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/services',
     '/areas',
     '/bench-ledger',
-    '/blood-sweat-sawdust',
+    ...(site.showToolReviews ? ['/blood-sweat-sawdust'] : []),
     '/about',
     '/quote',
     ...services.map((s) => `/services/${s.slug}`),
